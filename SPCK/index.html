@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechNews</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f5f7;
+      color: #252630;
+    }
+
+    .site-header {
+      width: 100%;
+      background: white;
+      border-bottom: 1px solid #dedfe3;
+    }
+
+    .navbar {
+      min-height: 96px;
+      padding: 12px 3.2%;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .brand {
+      width: 300px;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      width: 100%;
+      display: block;
+    }
+
+    .search-form {
+      height: 54px;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      border: 1px solid #dedfe4;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .search-icon {
+      padding-left: 18px;
+      font-size: 22px;
+      color: #777;
+    }
+
+    .search-form input {
+      flex: 1;
+      min-width: 0;
+      padding: 0 14px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    .search-form button {
+      height: 42px;
+      margin-right: 6px;
+      padding: 0 24px;
+      border: none;
+      border-radius: 6px;
+      background: #d71920;
+      color: white;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .search-form button:hover {
+      background: #b9141b;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-link {
+      min-height: 54px;
+      padding: 7px 13px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #252630;
+      border: 1px solid #dedfe4;
+      border-radius: 6px;
+      transition: 0.2s;
+    }
+
+    .nav-link:hover {
+      border-color: #12358b;
+    }
+
+    .nav-link strong {
+      display: block;
+      font-size: 14px;
+    }
+
+    .nav-link small {
+      display: block;
+      margin-top: 3px;
+      color: #858892;
+      font-size: 12px;
+    }
+
+    .nav-link:nth-child(2) strong {
+      color: #12358b;
+    }
+
+    .icon {
+      font-size: 24px;
+    }
+
+    @media (max-width: 1250px) {
+      .navbar {
+        flex-wrap: wrap;
+      }
+
+      .search-form {
+        order: 3;
+        flex-basis: 100%;
+      }
+
+      .nav-links {
+        margin-left: auto;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .navbar {
+        padding: 14px 16px;
+      }
+
+      .brand {
+        width: 230px;
+      }
+
+      .nav-links {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .search-form {
+        height: 49px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="navbar">
+
+      <a class="brand" href="#">
+        <img src="technews-logo.webp" alt="TechNews">
+      </a>
+
+      <form class="search-form" action="#" method="get">
+        <span class="search-icon">⌕</span>
+        <input type="search" name="q"
+          placeholder="Nhập tên bài viết, chủ đề cần tìm">
+        <button type="submit">Tìm kiếm</button>
+      </form>
+
+      <nav class="nav-links">
+
+        <a class="nav-link" href="#">
+          <span class="icon">🛒</span>
+          <span>
+            <strong>Giỏ hàng</strong>
+            <small>0 sản phẩm</small>
+          </span>
+        </a>
+
+        <a class="nav-link" href="#">
+          <span class="icon">▤</span>
+          <span>
+            <strong>Tin tức công nghệ</strong>
+            <small>Cập nhật mỗi ngày</small>
+          </span>
+        </a>
+
+        <a class="nav-link" href="#">
+          <span class="icon">♙</span>
+          <span>
+            <strong>Tài khoản</strong>
+            <small>Đăng nhập</small>
+          </span>
+        </a>
+
+      </nav>
+
+    </div>
+  </header>
+
+</body>
+</html>
